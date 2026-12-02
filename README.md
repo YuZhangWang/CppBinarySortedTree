@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/63BinarySortedTree` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppBinarySortedTree`](https://github.com/YuZhangWang/CppBinarySortedTree) |
-| 配套博客 | [Binary Sorted Tree](https://yuzhang.wang/project-cpp-binary-sorted-tree/) |
+| 配套博客 | [Binary Sorted Tree](https://yuzhang.wang/177-cpp-binary-sorted-tree/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ BinarySearchTreeNode* BinarySearchTree::Search(BinarySearchTreeNode* T, int Key)
 
 ## 相关文章
 
-- 博客文章：[Binary Sorted Tree](https://yuzhang.wang/project-cpp-binary-sorted-tree/)
+- 博客文章：[Binary Sorted Tree](https://yuzhang.wang/177-cpp-binary-sorted-tree/)
 - GitHub 仓库：[CppBinarySortedTree](https://github.com/YuZhangWang/CppBinarySortedTree)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
